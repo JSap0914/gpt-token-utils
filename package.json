@@ -41,20 +41,20 @@
       "types": "./dist/mod.d.mts"
     },
     "./BytePairDecoder": {
-      "import": "./dist/BytePairDecoder/mod.mjs",
-      "types": "./dist/BytePairDecoder/mod.d.mts"
+      "import": "./dist/BytePairDecoder.mjs",
+      "types": "./dist/BytePairDecoder.d.mts"
     },
     "./BytePairDecoder.mjs": {
-      "import": "./dist/BytePairDecoder/mod.mjs",
-      "types": "./dist/BytePairDecoder/mod.d.mts"
+      "import": "./dist/BytePairDecoder.mjs",
+      "types": "./dist/BytePairDecoder.d.mts"
     },
     "./BytePairEncoder": {
-      "import": "./dist/BytePairEncoder/mod.mjs",
-      "types": "./dist/BytePairEncoder/mod.d.mts"
+      "import": "./dist/BytePairEncoder.mjs",
+      "types": "./dist/BytePairEncoder.d.mts"
     },
     "./BytePairEncoder.mjs": {
-      "import": "./dist/BytePairEncoder/mod.mjs",
-      "types": "./dist/BytePairEncoder/mod.d.mts"
+      "import": "./dist/BytePairEncoder.mjs",
+      "types": "./dist/BytePairEncoder.d.mts"
     },
     "./tokenizer": {
       "import": "./dist/tokenizer/mod.mjs",
